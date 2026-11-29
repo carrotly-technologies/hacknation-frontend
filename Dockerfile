@@ -15,7 +15,7 @@ ENV VITE_DEMO_ACCOUNTS=$VITE_DEMO_ACCOUNTS
 RUN npm run build
 
 # ---- runtime ----
-FROM nginx:1.30-alpine AS runtime
+FROM nginx:1.31-alpine AS runtime
 # `apk upgrade` pulls Alpine security fixes released after the base image.
 # Run nginx as the unprivileged "nginx" user: the pid file goes to /tmp and the
 # cache dirs belong to nginx. Port 80 still works, because Docker lets
